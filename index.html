@@ -92,6 +92,7 @@ h1{margin:2px 0 10px;font-size:clamp(22px,3vw,30px);line-height:1.25}
 .nodg .dgs{display:none}
 .st{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));text-align:center;font-size:14px;line-height:1;color:#d6dae1;font-style:normal}
 .st i{font-style:normal;padding:2px 0;border-radius:3px}
+.st i.ar{font-weight:700;color:#5fc9a0}.st i.ar.p{color:var(--or)}
 .st i.g{opacity:.28}.st i.h{opacity:.25}.st i.x{color:#8d939c;position:relative}.st i.x::after{content:'×';position:absolute;right:8%;top:-2px;font-size:.6em;color:#c9ced6}
 .bc.on .st i.c{background:var(--or);color:#111;opacity:1}
 .lv{display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
@@ -320,7 +321,7 @@ textarea{width:100%;min-height:300px;font:13px/1.5 ui-monospace,Menlo,monospace;
         <div class="c2"><div class="big cn" id="now">—</div><div class="nx cn"><span class="nxl">次</span><span id="next">—</span></div></div>
         <div class="c3"><span id="pos">—</span><div class="pb" id="pb"></div></div>
         <div class="rh" id="rhBox"><span id="rhLab">右手</span><div class="st big" id="rh"></div></div>
-        <div class="rhl" id="rhl">↓ダウン ↑アップ　<i class="g">↓↑</i>＝空振り　<b class="xx">↓×</b>＝ブラッシング（左手で弦に軽く触れて音を消して振る）　·＝のばす</div>
+        <div class="rhl" id="rhl">↓ダウン ↑アップ　<i class="g">↓↑</i>＝空振り　<b class="xx">↓×</b>＝ブラッシング（左手で弦に軽く触れて音を消して振る）　·＝のばす　<b style="color:var(--or)">p</b>＝親指（ルートの弦）　<b style="color:#5fc9a0">i m a</b>＝3・2・1弦</div>
         <div class="c4"><span>今のキー</span><b id="nowKey"></b></div>
         <div class="dgs"><figure><figcaption>押さえ方（今）</figcaption><div id="dNow"></div></figure><figure><figcaption>次</figcaption><div id="dNext"></div></figure></div>
       </div>
@@ -2047,6 +2048,118 @@ A13 | AbM7
 A13 | AbM7
 A13 | AbM7
 A13 | AbM7`};
+SONGS.two_arp={title:"Just the Two of Us（アルペジオ）",artist:"Grover Washington Jr. feat. Bill Withers",bpm:94,key:'F',mode:'minor',ref:'Ab',ts:'4/4',mods:0,vid:'v8oqbWrP1QY',vids:[{l:'公式リリックビデオ（RHINO）',id:'v8oqbWrP1QY'}],def:{simple:false,power:false,capo:1,lv:2},
+ note:"アルペジオ版（カポ1）。p＝親指でルートの弦、i m a＝3・2・1弦。弾く弦だけ押さえればいい：Cmaj7は5弦3Fだけ、Em7は何も押さえない、G7は6弦3Fと1弦1F。右手Lv2＝4分音符（p i m a）、Lv3＝8分音符（p i m a m i m a）、Lv1＝コードの変わり目だけ。サビの途中の E（カポ1で D#m）は Fm（カポ1で Em）にそろえて簡単にしてある。",
+ text:`[イントロ]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Ebm7 | Ab7 Dbmaj7
+C7 Fm | Dbmaj7 C7 Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートC]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Fm
+Ebm7 Ab7 | Dbmaj7 C7
+Fm Dbmaj7 | C7 Fm
+Fm Ebm7 | Ab7 Dbmaj7
+C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートD]
+@1 L
+@2 A4
+@3 A8
+N.C. Dbmaj7 | C7 Fm
+Fm Ebm7 | Ab7 Dbmaj7
+C7 Fm | Dbmaj7 C7
+Fm Fm | Ebm7 Ab7
+Dbmaj7 C7 | Fm
+[間奏]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Bmaj7 Bb7
+Amaj7 Ab7 | Dbmaj7 Gb6
+Dbmaj7 C7 | Bmaj7 Bb7
+Amaj7 Ab7 | Dbmaj7 Gb6
+[間奏]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Ebm7 | Ab7 Dbmaj7
+C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートB]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Ebm7
+Ab7 Dbmaj7 | C7 Fm
+[パートC]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 | Fm Fm
+Ebm7 Ab7 | Dbmaj7 C7
+Fm Dbmaj7 | C7 Fm
+Fm Ebm7 | Ab7 Dbmaj7
+C7 Fm
+[間奏]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Fm | Ebm7 Ab7 Dbmaj7
+C7 Fm | Dbmaj7 C7 Fm Fm
+Ebm7 Ab7 Dbmaj7 | C7 Fm
+[間奏]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Fm | Ebm7 D7 Dbmaj7
+C7 Fm | Dbmaj7 C7 Fm Fm
+Ebm7 Ab7 Dbmaj7 | C7 Fm
+[間奏]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Fm | Ebm7 D7 Dbmaj7
+C7 Fm | Dbmaj7 C7 Fm Fm
+Ebm7 D7 Dbmaj7 | C7 Fm
+[アウトロ]
+@1 L
+@2 A4
+@3 A8
+Dbmaj7 C7 Fm Fm | Ebm7 D7`};
 SONGS.mari.note='Dのキーで開放弦が多い。「シンプル」にすると分数コードがふつうのコードになる';
 SONGS.lazy.note='ほぼパワーコード。Emの部分はブラッシング（×）を混ぜて刻む';
 
@@ -2180,8 +2293,9 @@ function patList(s){const lv=opt().lv||2;if(!s.pat&&!s.pats)return null;if(s.pat
 function patOf(i){const b=S.bars[i],s=S.secs[b.si],pl=patList(s);if(!pl||!pl.length)return null;const p=pl[(i-s.from)%pl.length];
   if(p==='Q'){const a=Array(b.beats*2).fill('-');for(let k=0;k<a.length;k+=2)a[k]='D';let k=0;segs(b).forEach(g=>{if(a[k]!=null)a[k]='D';k+=Math.round(g.w*2)});return a.join('')}
   if(p==='L'){const a=Array(b.beats*2).fill('-');let k=0;segs(b).forEach(g=>{if(g.c.r!=null&&a[k]!=null)a[k]='D';k+=Math.round(g.w*2)});return a.join('')}
+  if(p==='A4'||p==='A8'){const n=b.beats*2,a=Array(n).fill('-'),SEQ=p==='A4'?'pima':'pimamima';let k=0;segs(b).forEach(g=>{const l=Math.round(g.w*2);if(g.c.r!=null){let j=0;for(let t=0;t<l&&k+t<n;t+=(p==='A4'?2:1))a[k+t]=SEQ[j++%SEQ.length]}k+=l});return a.join('')}
   return (p+'--------').slice(0,b.beats*2)}
-const AR={D:['↓',''],U:['↑',''],d:['↓','g'],u:['↑','g'],X:['↓','x'],x:['↑','x'],'-':['·','h']};
+const AR={p:['p','ar p'],i:['i','ar'],m:['m','ar'],a:['a','ar'],D:['↓',''],U:['↑',''],d:['↓','g'],u:['↑','g'],X:['↓','x'],x:['↑','x'],'-':['·','h']};
 const stHtml=p=>[...p].map(ch=>{const a=AR[ch]||AR['-'];return `<i class="${a[1]}">${a[0]}</i>`}).join('');
 /* ---------- 五線譜（VexFlow） ---------- */
 const OPEN=[40,45,50,55,59,64],FLATK=new Set([5,10,3,8,1,6]);
@@ -2189,10 +2303,12 @@ const SH=['c','c#','d','d#','e','f','f#','g','g#','a','a#','b'],FL=['c','db','d'
 function pitches(c,si){const s=c&&c.r!=null&&shape(c);if(!s)return null;const cp=opt().capo||0,flat=FLATK.has(refSound(si));
   const ms=[...new Set(s.f.map((f,i)=>f<0?null:OPEN[i]+f+cp+12).filter(x=>x!=null))].sort((a,b)=>a-b);
   return ms.map(m=>`${(flat?FL:SH)[m%12]}/${Math.floor(m/12)-1}`)}
+function pitchOne(c,si,l){const s=c&&c.r!=null&&shape(c);if(!s)return null;const cp=opt().capo||0,flat=FLATK.has(refSound(si));
+  let i=l==='p'?s.f.findIndex(f=>f>=0):{i:3,m:4,a:5}[l];if(i<0||s.f[i]<0)return null;const m=OPEN[i]+s.f[i]+cp+12;return [`${(flat?FL:SH)[m%12]}/${Math.floor(m/12)-1}`]}
 function barEvents(bi){
   const b=S.bars[bi],n8=b.beats*2,p=patOf(bi),at=k=>conv(b.toks[Math.min(b.toks.length-1,Math.floor(k/2/(b.beats/b.toks.length)))]);
   const ev=[];
-  if(p&&st.strum){let cur=null;for(let k=0;k<n8;k++){const ch=p[k];if('DUXx'.includes(ch)){cur={pos:k,len:1,c:(ch==='X'||ch==='x')?'X':at(k)};ev.push(cur)}else if(cur)cur.len++;else{cur={pos:k,len:1,c:null};ev.push(cur)}}}
+  if(p&&st.strum){let cur=null;for(let k=0;k<n8;k++){const ch=p[k];if('DUXx'.includes(ch)){cur={pos:k,len:1,c:(ch==='X'||ch==='x')?'X':at(k)};ev.push(cur)}else if('pima'.includes(ch)){cur={pos:k,len:1,c:at(k),one:ch};ev.push(cur)}else if(cur)cur.len++;else{cur={pos:k,len:1,c:null};ev.push(cur)}}}
   else{let k=0;segs(b).forEach(g=>{const l=Math.round(g.w*2);ev.push({pos:k,len:l,c:g.c});k+=l})}
   return ev;
 }
@@ -2209,7 +2325,7 @@ function drawStaff(el,bi,e8,clef){
   const stave=new VF.Stave(2,4,W-4,{space_above_staff_ln:2,space_below_staff_ln:2});if(clef)stave.addClef('treble','default','8vb').addKeySignature(keySpec).addTimeSignature(`${b.beats}/4`);stave.setStyle({strokeStyle:'#5b616b',fillStyle:INK});stave.setContext(ctx).draw();
   const notes=[],ties=[];
   barEvents(bi).forEach(ev=>{
-    const keys=ev.c==='X'?['b/4/x2']:pitches(ev.c,b.si),on=e8>=ev.pos&&e8<ev.pos+ev.len;let prev=null;
+    const keys=ev.c==='X'?['b/4/x2']:(ev.one?pitchOne(ev.c,b.si,ev.one):pitches(ev.c,b.si)),on=e8>=ev.pos&&e8<ev.pos+ev.len;let prev=null;
     splitLen(ev.len).forEach(l=>{
       const d=DUR[l],n=new VF.StaveNote(Object.assign({keys:keys||['b/4'],duration:d,auto_stem:true,clef:'treble'},keys?{}:{type:'r'}));
       if(d.endsWith('d'))VF.Dot.buildAndAttach([n],{all:true});
